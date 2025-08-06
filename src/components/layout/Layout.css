@@ -1,0 +1,9 @@
+.layout {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    padding: 40px 15px 0 100px;
+    width: 100%;
+    height: 100dvh;
+    gap: 42px;
+}

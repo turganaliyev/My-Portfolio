@@ -1,0 +1,33 @@
+.nav {
+    width: 100%;
+    display: flex;
+}
+
+.nav__content {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    border-radius: 50px;
+    background: var(--onLightColor);
+    width: 56px;
+    height: 56px;
+    cursor: pointer;
+}
+
+.nav__title {
+    font-family: var(--third-family);
+    font-weight: 400;
+    font-size: 24px;
+    color: var(--titleColor);
+    animation: eround 2s infinite;
+}
+
+.nav__title span {
+    background: linear-gradient(180deg, #ff9c1a 0%, #ed250a 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

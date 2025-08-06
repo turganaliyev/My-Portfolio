@@ -1,0 +1,22 @@
+:root {
+    --font-family: "Raleway", sans-serif;
+    --second-family: "Poppins", sans-serif;
+    --third-family: "Pacifico", sans-serif;
+    --whiteColor: #f2f5f9;
+    --cardFon: #fff;
+    --titleColor: #0b0909;
+    --textColor: #000;
+    --boxColor: #e1e8ef;
+    --onLightColor: #EBF2FA;
+    --descrColor: rgba(11, 9, 9, 0.5);
+}
+
+[data-theme='dark'] {
+    --whiteColor: #121212;
+    --cardFon: #1e1e1e;
+    --titleColor: #fff;
+    --textColor: #ccc;
+    --boxColor: #2c2c2c;
+    --onLightColor: #1A1A1A;
+    --descrColor: rgba(224, 224, 224, 0.5);
+}

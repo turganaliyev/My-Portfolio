@@ -1,0 +1,32 @@
+@import url('./fonts.css');
+@import url('./root.css');  
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+body {
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    background: var(--whiteColor);
+    transition: .3s;
+}
+
+button,
+input {
+    border: none;
+    outline: none;
+}
+
+::-webkit-scrollbar {
+    width: 0;
+}
